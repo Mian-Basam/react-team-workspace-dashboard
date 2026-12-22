@@ -1,0 +1,128 @@
+/* ===== GLOBAL ===== */
+body {
+  font-family: "Inter", sans-serif;
+}
+
+/* ===== LAYOUT ===== */
+.app-container {
+  display: flex;
+  height: 100vh;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+  width: 220px;
+  background: #0f172a;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+}
+
+.sidebar button {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  background: #1e293b;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.sidebar button:hover {
+  background: #334155;
+}
+
+/* ===== MAIN ===== */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== HEADER ===== */
+.header {
+  background: white;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.dark .header {
+  background: #1e293b;
+}
+
+/* ===== CONTENT ===== */
+.content {
+  padding: 20px;
+  background: #f1f5f9;
+  flex: 1;
+}
+
+.dark .content {
+  background: #0f172a;
+}
+
+/* ===== PROJECT CARDS ===== */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.project-card {
+  background: white;
+  padding: 16px;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+.dark .project-card {
+  background: #1e293b;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+/* ===== BUTTON ===== */
+.btn {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #6366f1;
+  color: white;
+}
+
+.btn-success {
+  background: #22c55e;
+  color: white;
+}
+
+/* ===== LOGIN ===== */
+.login {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 100px;
+}
+
+.login button {
+  margin: 10px;
+}
+
+/* ===== NOTIFICATIONS ===== */
+.notifications {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+}

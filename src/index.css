@@ -1,0 +1,391 @@
+/* ================= GLOBAL ================= */
+body {
+  font-family: "Inter", sans-serif;
+  background: #f8fafc;
+}
+
+/* ================= LAYOUT ================= */
+.app-container {
+  display: flex;
+  height: 100vh;
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar {
+  width: 240px;
+  background: linear-gradient(180deg, #0f172a, #1e293b);
+  color: white;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sidebar h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.sidebar p {
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.sidebar button {
+  background: transparent;
+  border: none;
+  color: #cbd5f5;
+  text-align: left;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.sidebar button:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+/* ================= MAIN ================= */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ================= HEADER ================= */
+.header {
+  height: 70px;
+  background: white;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+}
+
+.header h3 {
+  font-weight: 600;
+}
+
+.header button {
+  margin-left: 10px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  background: #6366f1;
+  color: white;
+  cursor: pointer;
+}
+
+/* ================= CONTENT ================= */
+.content {
+  padding: 24px;
+  background: #f1f5f9;
+  flex: 1;
+  overflow-y: auto;
+}
+
+/* ================= SEARCH ================= */
+input {
+  padding: 10px;
+  width: 250px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  margin-bottom: 16px;
+}
+
+/* ================= BUTTON ================= */
+button {
+  cursor: pointer;
+}
+
+button.add-btn {
+  background: #22c55e;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+button.add-btn:hover {
+  background: #16a34a;
+}
+
+/* ================= PROJECT GRID ================= */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+/* ================= CARD ================= */
+.project-card {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  transition: all 0.2s ease;
+  border: 1px solid #e2e8f0;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.project-card h3 {
+  margin-bottom: 10px;
+}
+
+/* ================= STATUS BADGE ================= */
+.status {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.status.active {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.status.completed {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.status.pending {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+/* ================= CARD BUTTONS ================= */
+.card-actions button {
+  margin-right: 8px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  font-size: 12px;
+}
+
+.card-actions .complete {
+  background: #3b82f6;
+  color: white;
+}
+
+.card-actions .delete {
+  background: #ef4444;
+  color: white;
+}
+
+/* ================= LOGIN ================= */
+.login {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 120px;
+}
+
+.login h2 {
+  margin-bottom: 20px;
+}
+
+.login button {
+  margin: 10px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  background: #6366f1;
+  color: white;
+}
+
+/* ================= NOTIFICATIONS ================= */
+.notifications {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+}
+
+.toast {
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-top: 10px;
+  color: white;
+}
+
+.toast.success {
+  background: #22c55e;
+}
+
+.toast.error {
+  background: #ef4444;
+}
+
+/* ================= DARK MODE ================= */
+.dark {
+  background: #020617;
+  color: white;
+}
+
+.dark .header {
+  background: #0f172a;
+  border-color: #1e293b;
+}
+
+.dark .content {
+  background: #020617;
+}
+
+.dark .project-card {
+  background: #0f172a;
+  border-color: #1e293b;
+}
+/* PROJECT CONTAINER */
+.projects-container {
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+.projects-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+/* SEARCH */
+.search-input {
+  padding: 10px;
+  width: 260px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  margin-bottom: 20px;
+}
+
+/* EMPTY */
+.empty {
+  color: gray;
+  margin-top: 20px;
+}
+
+/* CARD HEADER */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* STATUS */
+.status {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.status.active {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.status.completed {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.status.pending {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+/* ACTIONS */
+.card-actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+}
+
+.complete-btn {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+/* CREATE FORM */
+.project-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.project-form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  width: 250px;
+}
+
+.project-form button {
+  background: #6366f1;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+/* ===== NOTIFICATIONS CONTAINER ===== */
+.notifications {
+  position: fixed;
+  bottom: 20px; /* ✅ moved from top → bottom */
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 999;
+}
+
+/* ===== TOAST ===== */
+.toast {
+  min-width: 250px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  color: white;
+  font-size: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+
+  /* animation */
+  animation: slideIn 0.3s ease;
+}
+
+/* ===== TYPES ===== */
+.toast.success {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+}
+
+.toast.error {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+}
+
+/* ===== ANIMATION ===== */
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
