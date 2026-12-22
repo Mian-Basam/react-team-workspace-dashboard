@@ -12,6 +12,7 @@
 ## Table of Contents
 
 - [Overview](#overview)
+- [Screenshots](#screenshots)
 - [Features](#features)
 - [Roles & Permissions](#roles--permissions)
 - [Tech Stack](#tech-stack)
@@ -27,6 +28,19 @@
 ## Overview
 
 This dashboard shows how to **organize global state in a React app without Redux**. Each concern has its own context: authentication, theme, notifications and projects. One `AppProviders` component composes them all, which keeps `App.jsx` to a few lines and makes every concern easy to test and replace.
+
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="screenshots/login.png" alt="Role-based login screen: Admin, Manager or Member" width="100%"><br><sub>Role-based login</sub></td>
+    <td width="50%" align="center"><img src="screenshots/dashboard-admin.png" alt="Admin dashboard with project cards, status badges and toast notifications" width="100%"><br><sub>Admin view: create, complete, delete + toasts</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="screenshots/dashboard-dark.png" alt="Team workspace dashboard in dark theme" width="100%"><br><sub>Dark theme</sub></td>
+    <td width="50%" align="center"><img src="screenshots/dashboard-member.png" alt="Read-only member view of the project dashboard" width="100%"><br><sub>Member view (read-only)</sub></td>
+  </tr>
+</table>
 
 ## Features
 
